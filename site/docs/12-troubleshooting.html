@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Common problems and practical fixes.">
+  <meta name="color-scheme" content="light dark">
+  <title>Troubleshooting and FAQ · AI as a Drawing Practice Partner</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script defer src="../assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">✎</span>
+        <span class="brand-text">Drawing Practice <small>with AI</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../docs/index.html">Start</a>
+        <a href="../docs/04-gesture-timer-drills.html">Drills</a>
+        <a href="../docs/08-prompt-library.html">Prompts</a>
+        <a href="../docs/09-exercises.html">Exercises</a>
+        <a href="../tools.html">Practice tools</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+          <span data-theme-label>Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-shell">
+      <aside class="page-toc" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <div class="toc">
+<ul>
+<li><a href="#the-ai-feedback-is-generic">&ldquo;The AI feedback is generic.&rdquo;</a></li>
+<li><a href="#the-ai-cannot-see-my-drawing-properly">&ldquo;The AI cannot see my drawing properly.&rdquo;</a></li>
+<li><a href="#the-ai-says-my-drawing-is-good-but-i-know-it-is-not">&ldquo;The AI says my drawing is good, but I know it is not.&rdquo;</a></li>
+<li><a href="#the-ai-and-i-disagree-about-what-i-see">&ldquo;The AI and I disagree about what I see.&rdquo;</a></li>
+<li><a href="#i-keep-asking-for-more-feedback-instead-of-drawing">&ldquo;I keep asking for more feedback instead of drawing.&rdquo;</a></li>
+<li><a href="#i-am-plateauing">&ldquo;I am plateauing.&rdquo;</a></li>
+<li><a href="#i-missed-a-week-and-feel-like-i-failed">&ldquo;I missed a week and feel like I failed.&rdquo;</a></li>
+<li><a href="#i-do-not-have-time">&ldquo;I do not have time.&rdquo;</a></li>
+<li><a href="#i-am-too-tired-to-draw">&ldquo;I am too tired to draw.&rdquo;</a></li>
+<li><a href="#my-hand-hurts">&ldquo;My hand hurts.&rdquo;</a></li>
+<li><a href="#i-do-not-know-what-to-draw">&ldquo;I do not know what to draw.&rdquo;</a></li>
+<li><a href="#i-cannot-find-good-references">&ldquo;I cannot find good references.&rdquo;</a></li>
+<li><a href="#can-i-use-ai-generated-images-as-references">&ldquo;Can I use AI-generated images as references?&rdquo;</a></li>
+<li><a href="#is-it-cheating-to-use-ai">&ldquo;Is it cheating to use AI?&rdquo;</a></li>
+<li><a href="#will-ai-make-me-a-worse-artist">&ldquo;Will AI make me a worse artist?&rdquo;</a></li>
+<li><a href="#how-do-i-know-if-a-reference-is-public-domain">&ldquo;How do I know if a reference is public domain?&rdquo;</a></li>
+<li><a href="#can-i-upload-my-drawing-to-an-ai">&ldquo;Can I upload my drawing to an AI?&rdquo;</a></li>
+<li><a href="#the-sites-session-log-is-not-saving">&ldquo;The site&rsquo;s session log is not saving.&rdquo;</a></li>
+<li><a href="#i-do-not-want-to-use-ai-at-all">&ldquo;I do not want to use AI at all.&rdquo;</a></li>
+<li><a href="#which-ai-tool-should-i-use">&ldquo;Which AI tool should I use?&rdquo;</a></li>
+<li><a href="#how-do-i-explain-this-to-a-friend">&ldquo;How do I explain this to a friend?&rdquo;</a></li>
+<li><a href="#what-if-i-only-have-5-minutes-a-day">&ldquo;What if I only have 5 minutes a day?&rdquo;</a></li>
+<li><a href="#i-feel-behind-everyone-else">&ldquo;I feel behind everyone else.&rdquo;</a></li>
+<li><a href="#the-prompts-are-too-long">&ldquo;The prompts are too long.&rdquo;</a></li>
+<li><a href="#i-keep-changing-plans">&ldquo;I keep changing plans.&rdquo;</a></li>
+<li><a href="#i-am-bored">&ldquo;I am bored.&rdquo;</a></li>
+<li><a href="#i-am-afraid-to-make-bad-drawings">&ldquo;I am afraid to make bad drawings.&rdquo;</a></li>
+<li><a href="#where-do-i-go-next">&ldquo;Where do I go next?&rdquo;</a></li>
+</ul>
+</div>
+
+        </details>
+      </aside>
+      <article class="prose">
+        <p class="page-meta">Beginner manual · 7 min read</p>
+        <h1 id="troubleshooting-and-faq">Troubleshooting and FAQ</h1>
+<p>These are the problems that come up most often. The fixes are practical, not motivational speeches.</p>
+<h2 id="the-ai-feedback-is-generic">&ldquo;The AI feedback is generic.&rdquo;</h2>
+<p>That usually means the prompt was generic.</p>
+<p>Try:</p>
+<ul>
+<li>one target only;</li>
+<li>a description of what you intended;</li>
+<li>a limit of 100 words;</li>
+<li>a request for one observation and one question;</li>
+<li>a rubric;</li>
+<li>no praise.</li>
+</ul>
+<p>If the feedback is still generic, use a checklist instead. You do not need AI to tell you whether a line of action is clear.</p>
+<h2 id="the-ai-cannot-see-my-drawing-properly">&ldquo;The AI cannot see my drawing properly.&rdquo;</h2>
+<p>Vision models are limited. They miss small details, misread edges, and sometimes invent what is not there.</p>
+<p>Try:</p>
+<ul>
+<li>a clear, evenly lit photo;</li>
+<li>crop out distractions;</li>
+<li>upload one drawing, not a page of many;</li>
+<li>ask the AI to state what it is unsure about;</li>
+<li>use the text-only method and describe the drawing yourself.</li>
+</ul>
+<p>If the AI&rsquo;s description does not match the drawing, stop using that response. Do not argue with it.</p>
+<h2 id="the-ai-says-my-drawing-is-good-but-i-know-it-is-not">&ldquo;The AI says my drawing is good, but I know it is not.&rdquo;</h2>
+<p>Models are often agreeable. &ldquo;Good&rdquo; is not feedback.</p>
+<p>Ask instead:</p>
+<ul>
+<li>&ldquo;Name one relationship that looks inconsistent.&rdquo;</li>
+<li>&ldquo;Which edge is sharpest?&rdquo;</li>
+<li>&ldquo;What is the first thing you notice, and why?&rdquo;</li>
+<li>&ldquo;What can you not tell from this image?&rdquo;</li>
+</ul>
+<p>Then check the answers yourself. You are allowed to disagree.</p>
+<h2 id="the-ai-and-i-disagree-about-what-i-see">&ldquo;The AI and I disagree about what I see.&rdquo;</h2>
+<p>Good. That means you are looking.</p>
+<p>Use the evidence rule: if the AI cannot point to a specific area, relationship, or value, do not act on it. If it can, check it. If you still disagree, trust your eyes and move on. You can revisit it later.</p>
+<h2 id="i-keep-asking-for-more-feedback-instead-of-drawing">&ldquo;I keep asking for more feedback instead of drawing.&rdquo;</h2>
+<p>Set a prompt budget for the session: one question, one response, then draw.</p>
+<p>Use this closer:</p>
+<pre><code class="language-text">I have enough feedback for this session. Give me one next action, one sentence for my log,
+and a reminder to stop prompting and draw. Under 50 words.
+</code></pre>
+<p>Then close the chat.</p>
+<h2 id="i-am-plateauing">&ldquo;I am plateauing.&rdquo;</h2>
+<p>Plateaus are normal. Check four things:</p>
+<ol>
+<li><strong>Are you practicing the same thing the same way?</strong> Change one variable.</li>
+<li><strong>Are you getting feedback?</strong> Use a checklist, a mirror, or one focused critique.</li>
+<li><strong>Are you sleeping and eating?</strong> Practice quality depends on your body.</li>
+<li><strong>Are you only performing?</strong> Add a drill that isolates a skill.</li>
+</ol>
+<p>A plateau is often a sign that your taste is ahead of your hand. That is uncomfortable, but it is not failure.</p>
+<h2 id="i-missed-a-week-and-feel-like-i-failed">&ldquo;I missed a week and feel like I failed.&rdquo;</h2>
+<p>Do one 10-minute session today. Do not restart the whole plan. Do not write a long apology in your log.</p>
+<p>A practice habit is built from returns, not perfect streaks.</p>
+<h2 id="i-do-not-have-time">&ldquo;I do not have time.&rdquo;</h2>
+<p>Use the 10-minute low-energy session:</p>
+<ul>
+<li>one object;</li>
+<li>five minutes drawing;</li>
+<li>two minutes comparing;</li>
+<li>one sentence.</li>
+</ul>
+<p>If you have five minutes, draw one shape. The habit is the point.</p>
+<h2 id="i-am-too-tired-to-draw">&ldquo;I am too tired to draw.&rdquo;</h2>
+<p>Lower the bar, not the identity.</p>
+<ul>
+<li>Draw with a pen so you cannot erase.</li>
+<li>Draw one object, one line.</li>
+<li>Trace the negative space with your eyes.</li>
+<li>Do a two-minute scribble.</li>
+<li>Listen to a short drawing video and make three marks.</li>
+</ul>
+<p>Rest is allowed. A rest day is not a failure. But if you want to maintain the habit, a two-minute session counts.</p>
+<h2 id="my-hand-hurts">&ldquo;My hand hurts.&rdquo;</h2>
+<p>Stop drawing. Take a break. Adjust your grip, your seating, and your paper angle. Do not push through pain.</p>
+<p>This manual is educational and is not medical advice. If pain persists, numbness occurs, or you have a health concern, talk to a qualified professional.</p>
+<h2 id="i-do-not-know-what-to-draw">&ldquo;I do not know what to draw.&rdquo;</h2>
+<p>Use ordinary objects:</p>
+<ul>
+<li>a mug;</li>
+<li>a shoe;</li>
+<li>a chair;</li>
+<li>a plant;</li>
+<li>a spoon;</li>
+<li>a bag;</li>
+<li>your hand;</li>
+<li>a corner of a room;</li>
+<li>a folded towel;</li>
+<li>a piece of fruit.</li>
+</ul>
+<p>Simple objects are better for beginners because you can see the whole shape.</p>
+<h2 id="i-cannot-find-good-references">&ldquo;I cannot find good references.&rdquo;</h2>
+<p>Use:</p>
+<ul>
+<li>life;</li>
+<li>your own photos;</li>
+<li>museum open-access collections;</li>
+<li>public-domain archives;</li>
+<li>library books;</li>
+<li>a friend who agrees to pose.</li>
+</ul>
+<p>Verify the source and rights. If you cannot verify it, do not publish it.</p>
+<h2 id="can-i-use-ai-generated-images-as-references">&ldquo;Can I use AI-generated images as references?&rdquo;</h2>
+<p>This manual does not recommend it for learning reality. A generated image is a model&rsquo;s guess, not evidence of anatomy, perspective, light, or history. If you use one, label it as fiction and verify anything factual independently.</p>
+<h2 id="is-it-cheating-to-use-ai">&ldquo;Is it cheating to use AI?&rdquo;</h2>
+<p>Using a tool is not cheating. Skipping the practice is the problem.</p>
+<p>AI can help you plan, ask questions, and notice patterns. It cannot make the marks or build your visual memory. If you are drawing first and using AI as a supplement, you are not cheating. You are using a tool.</p>
+<h2 id="will-ai-make-me-a-worse-artist">&ldquo;Will AI make me a worse artist?&rdquo;</h2>
+<p>Not by itself. Over-reliance can weaken your observation and judgment. That is why this manual emphasizes first passes, no-AI sessions, and checkable feedback.</p>
+<p>The risk is not the tool. The risk is outsourcing the looking.</p>
+<h2 id="how-do-i-know-if-a-reference-is-public-domain">&ldquo;How do I know if a reference is public domain?&rdquo;</h2>
+<p>You check the source. Look for a rights statement from the institution or creator. &ldquo;Public domain&rdquo; means different things in different countries, and a reproduction photo can have its own rights.</p>
+<p>When in doubt:</p>
+<ul>
+<li>use your own work;</li>
+<li>use a clear open license;</li>
+<li>ask permission;</li>
+<li>or keep the study private and do not publish it.</li>
+</ul>
+<p>This manual is not legal advice.</p>
+<h2 id="can-i-upload-my-drawing-to-an-ai">&ldquo;Can I upload my drawing to an AI?&rdquo;</h2>
+<p>Sometimes. Before you do:</p>
+<ul>
+<li>crop out personal details;</li>
+<li>do not upload other people&rsquo;s faces without consent;</li>
+<li>do not upload client work or medical images;</li>
+<li>check the provider&rsquo;s data settings;</li>
+<li>consider a local model.</li>
+</ul>
+<p>If you are unsure, describe the drawing instead.</p>
+<h2 id="the-sites-session-log-is-not-saving">&ldquo;The site&rsquo;s session log is not saving.&rdquo;</h2>
+<p>The log uses your browser&rsquo;s <code>localStorage</code>. It may not work if:</p>
+<ul>
+<li>you are in a private browsing window;</li>
+<li>your browser blocks site data;</li>
+<li>you opened the HTML file directly with a restrictive browser setting;</li>
+<li>storage is full.</li>
+</ul>
+<p>Try a normal browser window, or use a paper log. The site never sends your entries anywhere.</p>
+<h2 id="i-do-not-want-to-use-ai-at-all">&ldquo;I do not want to use AI at all.&rdquo;</h2>
+<p>Then do not. The exercises, timer drills, rubrics, and logs work without it. AI is optional. The manual is designed so you can ignore every prompt and still have a complete practice system.</p>
+<h2 id="which-ai-tool-should-i-use">&ldquo;Which AI tool should I use?&rdquo;</h2>
+<p>Use the one you have, with the privacy settings you understand. A free chat assistant is enough for planning and text feedback. A local model is useful if you want to keep notes on your machine. A pencil and paper are enough if you do not want either.</p>
+<p>Do not choose a tool because it promises to make art for you. Choose it because it helps you practice.</p>
+<h2 id="how-do-i-explain-this-to-a-friend">&ldquo;How do I explain this to a friend?&rdquo;</h2>
+<p>Say:</p>
+<blockquote>
+<p>I am using AI like a practice assistant. It helps me plan drills, ask better questions, and review my notes. I still draw everything myself, and I do not upload private images.</p>
+</blockquote>
+<p>That is the whole idea.</p>
+<h2 id="what-if-i-only-have-5-minutes-a-day">&ldquo;What if I only have 5 minutes a day?&rdquo;</h2>
+<p>Do this:</p>
+<ol>
+<li>One object.</li>
+<li>Two minutes: biggest shape.</li>
+<li>Two minutes: one relationship.</li>
+<li>One minute: one sentence.</li>
+</ol>
+<p>Five minutes a day for a month is 150 minutes of practice. That is real.</p>
+<h2 id="i-feel-behind-everyone-else">&ldquo;I feel behind everyone else.&rdquo;</h2>
+<p>Comparison is not a practice plan. You do not know what someone else practiced, how long they practiced, or what help they had.</p>
+<p>Compare your work to your own work from a month ago. If you cannot see a change, use the progress signs in <a href="10-progress-logs.html">Progress Logs</a>. If you still cannot see one, ask one specific question and do one more session.</p>
+<h2 id="the-prompts-are-too-long">&ldquo;The prompts are too long.&rdquo;</h2>
+<p>Use the short versions:</p>
+<ul>
+<li>&ldquo;Give me one 10-minute drill for [skill]. Under 80 words.&rdquo;</li>
+<li>&ldquo;Name one thing to check in this drawing. One sentence.&rdquo;</li>
+<li>&ldquo;Ask me one question about my focal point.&rdquo;</li>
+<li>&ldquo;Turn this goal into a three-step session.&rdquo;</li>
+</ul>
+<p>Short prompts often produce clearer answers.</p>
+<h2 id="i-keep-changing-plans">&ldquo;I keep changing plans.&rdquo;</h2>
+<p>Choose one target for two weeks. Put the plan where you can see it. Hide the other plans in a folder. A plan you follow imperfectly is better than five plans you abandon.</p>
+<h2 id="i-am-bored">&ldquo;I am bored.&rdquo;</h2>
+<p>Boredom is information. Try one variation:</p>
+<ul>
+<li>new subject;</li>
+<li>new tool;</li>
+<li>shorter timer;</li>
+<li>larger paper;</li>
+<li>draw with your non-dominant hand;</li>
+<li>copy a public-domain master;</li>
+<li>draw outside;</li>
+<li>draw something ugly on purpose.</li>
+</ul>
+<p>If you are still bored, take a break. Practice does not have to be entertaining every day, but it should not be a punishment.</p>
+<h2 id="i-am-afraid-to-make-bad-drawings">&ldquo;I am afraid to make bad drawings.&rdquo;</h2>
+<p>Make bad drawings on purpose. Use cheap paper. Use pen. Set a two-minute timer. Fill a page with terrible gestures. The fear of bad drawings is usually a fear of being seen. Give yourself a private space to be bad.</p>
+<p>Skill grows in the bad drawings.</p>
+<h2 id="where-do-i-go-next">&ldquo;Where do I go next?&rdquo;</h2>
+<p>Read your last month of logs. Choose:</p>
+<ul>
+<li>one skill you avoided;</li>
+<li>one skill you enjoyed;</li>
+<li>one project you want to make.</li>
+</ul>
+<p>Make a four-week plan with one focus. Then start with a 10-minute session today.</p>
+<p>Next: <a href="13-glossary.html">Glossary</a>.</p>
+        <div class="page-next">
+          <a href="../docs/index.html">Back to the manual start</a>
+          <a href="../tools.html">Open the practice timer</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">AI as a Drawing Practice Partner</p>
+        <p class="footer-note">A local-first beginner manual. No analytics. No accounts. No image generation.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Manual</p>
+        <a href="../docs/index.html">Start Here</a>
+        <a href="../docs/04-gesture-timer-drills.html">Gesture Timer Drills</a>
+        <a href="../docs/05-composition-feedback.html">Composition Feedback</a>
+        <a href="../docs/08-prompt-library.html">Prompt Library</a>
+      </div>
+      <div>
+        <p class="footer-heading">Practice</p>
+        <a href="../docs/09-exercises.html">Exercises</a>
+        <a href="../docs/10-progress-logs.html">Progress Logs</a>
+        <a href="../docs/11-30-day-plan.html">30-Day Plan</a>
+        <a href="../tools.html">Timer and session log</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC. Released under the MIT License.</p>
+      <p>Educational use only. Not medical, legal, or financial advice.</p>
+    </div>
+  </footer>
+</body>
+</html>

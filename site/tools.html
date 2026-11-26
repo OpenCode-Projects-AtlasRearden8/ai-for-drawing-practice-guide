@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local-only gesture timer and drawing session log for the AI as a Drawing Practice Partner manual.">
+  <meta name="color-scheme" content="light dark">
+  <title>Practice Tools · AI as a Drawing Practice Partner</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">✎</span>
+        <span class="brand-text">Drawing Practice <small>with AI</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="docs/index.html">Start</a>
+        <a href="docs/04-gesture-timer-drills.html">Drills</a>
+        <a href="docs/08-prompt-library.html">Prompts</a>
+        <a href="docs/09-exercises.html">Exercises</a>
+        <a href="tools.html" aria-current="page">Practice tools</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+          <span data-theme-label>Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap tools-hero">
+      <p class="eyebrow">Companion tools</p>
+      <h1>A timer, a log, and no server.</h1>
+      <p class="tools-lede">These tools run entirely in your browser. The timer uses no account. The session log saves to this browser's local storage until you export or delete it. Nothing is sent anywhere.</p>
+      <p class="privacy-note"><strong>Privacy note:</strong> do not enter names, client details, medical information, or anything you would not want someone using this device to see. Local storage is not encrypted.</p>
+    </section>
+
+    <section class="wrap tools-grid" aria-label="Practice tools">
+      <section class="tool-panel" id="gesture-timer" aria-labelledby="timer-heading">
+        <div class="tool-head">
+          <div>
+            <p class="eyebrow">Gesture timer</p>
+            <h2 id="timer-heading">Set the round. Draw the action.</h2>
+          </div>
+          <span class="tool-badge">Local only</span>
+        </div>
+
+        <div class="timer-display-wrap">
+          <p class="timer-display" id="timer-display" role="timer" aria-live="off">01:00</p>
+          <p class="timer-status" id="timer-status" aria-live="polite">Ready. Choose a round length.</p>
+          <div class="timer-progress" aria-hidden="true"><span id="timer-progress-bar"></span></div>
+        </div>
+
+        <div class="timer-presets" aria-label="Round length">
+          <button type="button" class="chip" data-timer-seconds="30">30 sec</button>
+          <button type="button" class="chip is-active" data-timer-seconds="60">1 min</button>
+          <button type="button" class="chip" data-timer-seconds="120">2 min</button>
+          <button type="button" class="chip" data-timer-seconds="300">5 min</button>
+          <button type="button" class="chip" data-timer-seconds="600">10 min</button>
+        </div>
+
+        <div class="timer-controls">
+          <button type="button" class="button button-primary" id="timer-start">Start</button>
+          <button type="button" class="button button-quiet" id="timer-pause" disabled>Pause</button>
+          <button type="button" class="button button-quiet" id="timer-reset">Reset</button>
+        </div>
+
+        <div class="timer-options">
+          <label for="timer-focus">Focus</label>
+          <select id="timer-focus">
+            <option>Line of action</option>
+            <option>Weight and support</option>
+            <option>Silhouette</option>
+            <option>Relationships</option>
+            <option>Rhythm and flow</option>
+            <option>Composition thumbnails</option>
+          </select>
+          <label class="check-row">
+            <input type="checkbox" id="timer-sound" checked>
+            <span>Beep when the round ends</span>
+          </label>
+        </div>
+
+        <div class="timer-footer">
+          <p>Rounds finished: <strong id="timer-rounds">0</strong></p>
+          <p class="timer-hint">Turn the page after each round. Do not erase.</p>
+        </div>
+      </section>
+
+      <section class="tool-panel" id="session-log" aria-labelledby="log-heading">
+        <div class="tool-head">
+          <div>
+            <p class="eyebrow">Session log</p>
+            <h2 id="log-heading">Four lines are enough.</h2>
+          </div>
+          <span class="tool-badge">Local storage</span>
+        </div>
+
+        <form id="session-form" class="log-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="log-date">Date</label>
+              <input type="date" id="log-date" name="date" required>
+            </div>
+            <div class="field">
+              <label for="log-minutes">Minutes</label>
+              <input type="number" id="log-minutes" name="minutes" min="1" max="600" value="15" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="log-focus">Focus</label>
+            <input type="text" id="log-focus" name="focus" maxlength="120" placeholder="e.g. 60-second gesture, weight" required>
+          </div>
+          <div class="field">
+            <label for="log-saw">One thing I saw</label>
+            <textarea id="log-saw" name="saw" rows="3" maxlength="500" placeholder="e.g. both legs were vertical, so the figure felt stiff" required></textarea>
+          </div>
+          <div class="field">
+            <label for="log-next">Next check</label>
+            <input type="text" id="log-next" name="next" maxlength="200" placeholder="e.g. mark the support foot before the outline" required>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="log-ai" name="ai">
+            <span>I used AI during this session</span>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="button button-primary">Save session</button>
+            <span class="form-status" id="log-status" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <div class="log-list-head">
+          <h3>Saved sessions <span id="log-count">(0)</span></h3>
+          <div class="log-actions">
+            <button type="button" class="text-button" id="log-export-json">Export JSON</button>
+            <button type="button" class="text-button" id="log-export-md">Export Markdown</button>
+            <button type="button" class="text-button danger" id="log-clear">Delete all</button>
+          </div>
+        </div>
+        <div class="log-list" id="log-entries" aria-live="polite">
+          <p class="empty-state" id="log-empty">No sessions saved yet. A four-line log is enough.</p>
+        </div>
+        <p class="storage-note" id="storage-note" hidden></p>
+      </section>
+    </section>
+
+    <section class="wrap section tools-help">
+      <div class="section-head">
+        <p class="eyebrow">How to use the timer</p>
+        <h2>One focus per round.</h2>
+      </div>
+      <div class="help-grid">
+        <div class="help-card">
+          <span class="help-num">30–60 sec</span>
+          <h3>Action only</h3>
+          <p>One to three lines. Tilt, weight, direction. No detail, no faces, no shading.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">2 min</span>
+          <h3>Add relationships</h3>
+          <p>Mark two or three key distances. Check the main axes. Resist the urge to draw features.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">5–10 min</span>
+          <h3>Add structure</h3>
+          <p>Simple volumes, overlaps, and a visible gesture line underneath. Keep the action readable.</p>
+        </div>
+      </div>
+      <div class="inline-cta">
+        <p><strong>Need the full drill sequence?</strong> The gesture chapter has a 20-minute and a 45-minute session.</p>
+        <a class="text-link" href="docs/04-gesture-timer-drills.html">Read Gesture Timer Drills →</a>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="section-head">
+        <p class="eyebrow">Before you draw</p>
+        <h2>Three prompts for a clearer session.</h2>
+      </div>
+      <div class="prompt-strip">
+        <div class="prompt-mini">
+          <h3>When you feel stuck</h3>
+          <p>“I have 10 minutes and no ideas. Give me three ordinary objects that each teach a different skill: ellipses, overlap, and weight.”</p>
+          <a href="docs/08-prompt-library.html#start-and-restart">More start prompts →</a>
+        </div>
+        <div class="prompt-mini">
+          <h3>When feedback is vague</h3>
+          <p>“Look at this drawing only for weight. Give me one observation and one question. Do not praise. Under 60 words.”</p>
+          <a href="docs/08-prompt-library.html#feedback-and-critique">More critique prompts →</a>
+        </div>
+        <div class="prompt-mini">
+          <h3>When you need to stop</h3>
+          <p>“I have enough feedback. Give me one next action, one sentence for my log, and a reminder to stop prompting and draw.”</p>
+          <a href="docs/08-prompt-library.html#how-to-stop-prompting">Close the loop →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">AI as a Drawing Practice Partner</p>
+        <p class="footer-note">A local-first beginner manual. No analytics. No accounts. No image generation.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Manual</p>
+        <a href="docs/index.html">Start Here</a>
+        <a href="docs/04-gesture-timer-drills.html">Gesture Timer Drills</a>
+        <a href="docs/05-composition-feedback.html">Composition Feedback</a>
+        <a href="docs/08-prompt-library.html">Prompt Library</a>
+      </div>
+      <div>
+        <p class="footer-heading">Practice</p>
+        <a href="docs/09-exercises.html">Exercises</a>
+        <a href="docs/10-progress-logs.html">Progress Logs</a>
+        <a href="docs/11-30-day-plan.html">30-Day Plan</a>
+        <a href="tools.html">Timer and session log</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC. Released under the MIT License.</p>
+      <p>Educational use only. Not medical, legal, or financial advice.</p>
+    </div>
+  </footer>
+</body>
+</html>

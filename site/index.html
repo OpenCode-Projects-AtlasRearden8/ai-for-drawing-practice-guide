@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A plain-English beginner manual for using AI as a drawing practice partner: references, gesture timers, composition feedback, deliberate practice, and avoiding over-reliance.">
+  <meta name="color-scheme" content="light dark">
+  <title>AI as a Drawing Practice Partner · A beginner manual</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body class="landing">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">✎</span>
+        <span class="brand-text">Drawing Practice <small>with AI</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="docs/index.html" aria-current="page">Start</a>
+        <a href="docs/04-gesture-timer-drills.html">Drills</a>
+        <a href="docs/08-prompt-library.html">Prompts</a>
+        <a href="docs/09-exercises.html">Exercises</a>
+        <a href="tools.html">Practice tools</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+          <span data-theme-label>Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A beginner manual from Asdale Dynamics, LLC</p>
+          <h1>AI as a drawing practice partner.</h1>
+          <p class="hero-lede">Use AI to plan better drills, ask sharper questions, and notice patterns in your work — while the pencil, the looking, and the judgment stay in your hands.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="docs/index.html">Start the manual</a>
+            <a class="button button-quiet" href="tools.html">Open the practice timer</a>
+          </div>
+          <p class="hero-small">No image-generation hype. No accounts. No analytics. Works with paper and a pencil.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 430" role="img" aria-label="Hand-drawn practice sheet with a mug, gesture figure, and timer">
+            <rect x="16" y="16" width="488" height="398" rx="18" fill="none" stroke="currentColor" stroke-width="2" opacity=".28"/>
+            <path d="M52 76c22-20 54-16 76 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+            <path d="M64 112h84l-9 112c-1 14-12 24-26 24H99c-14 0-25-10-26-24L64 112Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M148 137c31-6 51 14 48 39-3 23-24 34-44 28" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M78 152h56" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+            <path d="M79 176h53" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+            <circle cx="111" cy="288" r="5" fill="currentColor" opacity=".7"/>
+            <path d="M111 288l-15 62m15-62l23 51m-23-51l-25 14m25-14l29 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+            <path d="M296 82c24 4 37 30 30 56-7 25-30 37-48 28-18-8-24-33-13-54 6-12 18-19 31-18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M299 108c10 3 18 14 17 27-1 15-12 26-25 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+            <path d="M285 165c-3 35-13 61-31 87m31-87c15 25 29 44 50 58m-50-58c-13 8-28 12-43 13m93 45l17 46m-17-46l-27 42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M296 74c-17 1-32 12-40 27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+            <path d="M336 46l11 0m-5.5-5.5v11" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+            <path d="M384 88l14 0m-7-7v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+            <circle cx="390" cy="250" r="58" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".65"/>
+            <path d="M390 250l0-37m0 37l28 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M390 210v-4m40 44h4m-84 0h4m36 36v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+            <text x="362" y="330" font-family="ui-monospace, monospace" font-size="13" fill="currentColor" opacity=".6">30 sec</text>
+            <path d="M50 354c58-9 108-9 156 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+            <path d="M60 376c70-8 130-7 194 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".25"/>
+            <path d="M443 336l14-14m-14 14l14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-paper">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The promise</p>
+          <h2>Practice first. Prompts second.</h2>
+          <p>This is not a book about typing a prompt and getting art. It is a complete beginner practice system built around looking, mark-making, comparison, and rest.</p>
+        </div>
+        <div class="loop" aria-label="The practice loop">
+          <div class="loop-step"><span>01</span><strong>Look</strong><p>Name the biggest shape, the darkest value, and the direction of the subject.</p></div>
+          <div class="loop-arrow" aria-hidden="true">→</div>
+          <div class="loop-step"><span>02</span><strong>Draw</strong><p>Set a timer. Make a first pass alone, before asking for any feedback.</p></div>
+          <div class="loop-arrow" aria-hidden="true">→</div>
+          <div class="loop-step"><span>03</span><strong>Compare</strong><p>Put the drawing beside the subject. Find one concrete difference.</p></div>
+          <div class="loop-arrow" aria-hidden="true">→</div>
+          <div class="loop-step"><span>04</span><strong>Adjust</strong><p>Change one thing. Redraw. Log one sentence. Stop.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="section-head section-head-wide">
+        <div>
+          <p class="eyebrow">What is inside</p>
+          <h2>A manual you can work through, not just read.</h2>
+        </div>
+        <p class="section-aside">Fourteen chapters, twelve exercises, six copy-ready templates, a gesture timer, and a local-only session log. Start anywhere. Finish a session today.</p>
+      </div>
+      <div class="card-grid">
+        <a class="card" href="docs/index.html">
+          <span class="card-num">01</span>
+          <h3>Start Here</h3>
+          <p>A 20-minute first session, the four ground rules, and a gentle map of the whole guide.</p>
+          <span class="card-link">Read the first chapter →</span>
+        </a>
+        <a class="card" href="docs/03-references.html">
+          <span class="card-num">02</span>
+          <h3>References</h3>
+          <p>Find, verify, and study references without copying. Includes provenance checks and a reference log.</p>
+          <span class="card-link">Study references →</span>
+        </a>
+        <a class="card" href="docs/04-gesture-timer-drills.html">
+          <span class="card-num">03</span>
+          <h3>Gesture Timer Drills</h3>
+          <p>30 seconds to 10 minutes. A ladder for action, weight, silhouette, and structure.</p>
+          <span class="card-link">Start a drill →</span>
+        </a>
+        <a class="card" href="docs/05-composition-feedback.html">
+          <span class="card-num">04</span>
+          <h3>Composition Feedback</h3>
+          <p>A seven-point rubric, text-only options, and a clear way to judge AI critique.</p>
+          <span class="card-link">Get useful critique →</span>
+        </a>
+        <a class="card" href="docs/06-deliberate-practice.html">
+          <span class="card-num">05</span>
+          <h3>Deliberate Practice</h3>
+          <p>Turn a vague goal into a target, a drill, and evidence you can see.</p>
+          <span class="card-link">Build a plan →</span>
+        </a>
+        <a class="card" href="docs/07-avoiding-over-reliance.html">
+          <span class="card-num">06</span>
+          <h3>Avoiding Over-Reliance</h3>
+          <p>Warning signs, no-AI sessions, and a practical independence audit.</p>
+          <span class="card-link">Keep the skill yours →</span>
+        </a>
+      </div>
+      <div class="inline-cta">
+        <p><strong>Want the full contents?</strong> The manual index lists every chapter, template, and exercise.</p>
+        <a class="text-link" href="docs/index.html">Open the table of contents →</a>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="section-head section-head-wide">
+        <div>
+          <p class="eyebrow">Copy-ready templates</p>
+          <h2>Six pages that make practice easier to repeat.</h2>
+        </div>
+        <p class="section-aside">Print them, paste them into a notebook, or copy them into a text file. Every template is also available in Markdown under <code>docs/templates/</code>.</p>
+      </div>
+      <div class="help-grid">
+        <div class="help-card">
+          <span class="help-num">Daily</span>
+          <h3><a href="docs/templates/practice-session-log.html">Practice Session Log</a></h3>
+          <p>Date, focus, one thing you saw, one next check. Four lines is enough.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">Weekly</span>
+          <h3><a href="docs/templates/weekly-review.html">Weekly Review</a></h3>
+          <p>Ten minutes to read the week's logs and choose one focus.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">Monthly</span>
+          <h3><a href="docs/templates/monthly-review.html">Monthly Review</a></h3>
+          <p>Look for faster noticing, clearer questions, and honest evidence.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">Sources</span>
+          <h3><a href="docs/templates/reference-log.html">Reference Log</a></h3>
+          <p>Record the source, rights, and one skill for every reference you keep.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">Critique</span>
+          <h3><a href="docs/templates/composition-critique.html">Composition Critique</a></h3>
+          <p>Make your own first pass before asking AI for a rubric-based critique.</p>
+        </div>
+        <div class="help-card">
+          <span class="help-num">Planning</span>
+          <h3><a href="docs/templates/deliberate-practice-plan.html">Deliberate Practice Plan</a></h3>
+          <p>One target, one cycle, one review. Short enough to follow.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-ink">
+      <div class="wrap tools-promo">
+        <div>
+          <p class="eyebrow">Built for practice</p>
+          <h2>A timer and a session log that stay on your device.</h2>
+          <p>The companion tools are plain HTML, CSS, and JavaScript. No login. No server. The timer runs in your browser, and the session log saves to local storage until you export or delete it.</p>
+        </div>
+        <div class="tool-preview">
+          <div class="tool-preview-top">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="tool-preview-title">gesture timer</span>
+          </div>
+          <p class="tool-preview-time">01:00</p>
+          <p class="tool-preview-label">Focus: weight and support</p>
+          <div class="tool-preview-bar"><span></span></div>
+          <div class="tool-preview-buttons"><span>30s</span><span>60s</span><span>2m</span><span>5m</span></div>
+        </div>
+        <div class="tools-actions">
+          <a class="button button-light" href="tools.html">Open the practice tools</a>
+          <p>Private by default. Local by design.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="section-head">
+        <p class="eyebrow">Ground rules</p>
+        <h2>Small rules that protect the practice.</h2>
+      </div>
+      <div class="rules">
+        <div class="rule"><span>1</span><h3>Draw first, ask second.</h3><p>Your first pass protects your judgment and gives the feedback something to compare.</p></div>
+        <div class="rule"><span>2</span><h3>Verify references.</h3><p>AI can invent artists, dates, and links. Open the source and read the rights statement.</p></div>
+        <div class="rule"><span>3</span><h3>Protect privacy.</h3><p>No private faces, medical images, client work, or anything you lack permission to share.</p></div>
+        <div class="rule"><span>4</span><h3>Keep a no-AI day.</h3><p>Prove to yourself that the skill lives in your hands, not in a chat window.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap section section-start">
+      <div class="start-card">
+        <div>
+          <p class="eyebrow">Your first session</p>
+          <h2>One object. Two drawings. Twenty minutes.</h2>
+          <p>You do not need to read the whole manual first. Pick up a mug, set a timer, and do the first session in the Start Here chapter.</p>
+        </div>
+        <a class="button button-primary" href="docs/index.html#your-first-20-minute-session">Start the 20-minute session</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">AI as a Drawing Practice Partner</p>
+        <p class="footer-note">A local-first beginner manual. No analytics. No accounts. No image generation.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Manual</p>
+        <a href="docs/index.html">Start Here</a>
+        <a href="docs/04-gesture-timer-drills.html">Gesture Timer Drills</a>
+        <a href="docs/05-composition-feedback.html">Composition Feedback</a>
+        <a href="docs/08-prompt-library.html">Prompt Library</a>
+      </div>
+      <div>
+        <p class="footer-heading">Practice</p>
+        <a href="docs/09-exercises.html">Exercises</a>
+        <a href="docs/10-progress-logs.html">Progress Logs</a>
+        <a href="docs/11-30-day-plan.html">30-Day Plan</a>
+        <a href="tools.html">Timer and session log</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC. Released under the MIT License.</p>
+      <p>Educational use only. Not medical, legal, or financial advice.</p>
+    </div>
+  </footer>
+</body>
+</html>
